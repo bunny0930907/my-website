@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-Hant" style="">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Hong Yuan Artisan Trattoria | 空間與料理的溫度</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@200..800&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#fbf9f4",
+                        "on-tertiary-fixed": "#241a00",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#ff8487",
+                        "outline-variant": "#e0bfbe",
+                        "gold-glow": "rgba(212, 175, 55, 0.08)",
+                        "tertiary-fixed": "#ffe088",
+                        "on-tertiary-container": "#4e3d00",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#a0d493",
+                        "on-background": "#1b1c19",
+                        "secondary-container": "#bcf1ad",
+                        "tertiary-container": "#cba72f",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#23501e",
+                        "surface-container": "#f0eee9",
+                        "cinematic-dark": "#1a1c19",
+                        "surface-variant": "#e4e2dd",
+                        "cinematic-green": "#2d4739",
+                        "on-primary-fixed-variant": "#8e0e24",
+                        "on-secondary-fixed": "#002201",
+                        "on-primary-fixed": "#400009",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#b02b39",
+                        "outline": "#8c7070",
+                        "error": "#ba1a1a",
+                        "tertiary": "#735c00",
+                        "surface": "#fbf9f4",
+                        "secondary": "#3b6934",
+                        "primary-container": "#81001c",
+                        "primary-fixed-dim": "#ffb3b3",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#580010",
+                        "on-surface": "#1b1c19",
+                        "inverse-primary": "#ffb3b3",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#ffdad9",
+                        "on-surface-variant": "#594141",
+                        "cinematic-cream": "#faf9f6",
+                        "inverse-on-surface": "#f2f1ec",
+                        "surface-container-high": "#eae8e3",
+                        "background": "#fbf9f4",
+                        "inverse-surface": "#30312e",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "amber-glow": "rgba(166, 25, 46, 0.15)"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "80px",
+                        "margin-mobile": "16px",
+                        "xs": "4px",
+                        "margin-desktop": "64px",
+                        "sm": "12px",
+                        "md": "24px",
+                        "lg": "48px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["EB Garamond"],
+                        "display-lg-mobile": ["EB Garamond"],
+                        "headline-md": ["EB Garamond"],
+                        "body-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "label-xs": ["Manrope"],
+                        "headline-lg": ["EB Garamond"],
+                        "display-lg": ["EB Garamond"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "display-lg-mobile": ["48px", { "lineHeight": "1.1", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "300" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "300" }],
+                        "label-sm": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "label-xs": ["10px", { "lineHeight": "1.0", "letterSpacing": "0.2em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "display-lg": ["88px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+            display: inline-block;
+            line-height: 1
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none
+        }
+
+        .cinematic-grain {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 999;
+            opacity: 0.03;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCKoex9U3FRdE171dlg4dFr-SeqB2IWvFO5EPyLu6dNkM7z_QiUTZTknuGBr_8XtEobfpVXkzyuLEEMOy0PKEY-nqbAKXINIoDlkyQvrQaY8v-xzPRougejc_ci5-ZP4zrO_S_1tugUd6yRgPVnXrgYXozhuYeSLbyTtTICEQETdCsPjXAZfBGJ5ex-gTXzf5LJ071Cf84J0KOZaOohsq2VmcS-7OVtL5SqDMR4hyZUB5NHFZ4ua2CqIumGwzF56WJBUs2vGLtVFdo)
+        }
+
+        .main-carousel-container {
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+        }
+
+        .main-carousel-slide {
+            scroll-snap-align: center;
+            flex: 0 0 100%;
+        }
+
+        .thumbnail-active {
+            border: 2px solid #580010;
+            opacity: 1;
+        }
+
+        .thumbnail-inactive {
+            border: 2px solid transparent;
+            opacity: 0.6;
+        }
+
+        @keyframes plant-sway {
+
+            0%,
+            100% {
+                transform: rotate(0deg);
+            }
+
+            50% {
+                transform: rotate(2deg);
+            }
+        }
+
+        .plant-sketch {
+            animation: plant-sway 10s ease-in-out infinite
+        }
+
+        /* Lightbox Styles */
+        #lightbox-modal {
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+
+        #lightbox-modal.hidden {
+            opacity: 0;
+            visibility: hidden;
+            display: flex;
+            /* keep flex structure but invisible */
+        }
+
+        #lightbox-modal.flex {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden selection:bg-primary/10">
+    <nav
+        class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline">
+        <div
+            class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center py-2 md:py-4">
+            <div class="w-10 md:w-24"></div>
+            <a class="flex items-center h-auto py-2 relative z-50" href="index.html"></a>
+            <button
+                class="flex items-center gap-xs md:gap-sm text-on-surface hover:text-primary transition-colors relative z-50 p-xs w-10 md:w-24 justify-end"
+                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); if (menu.classList.contains('hidden')) { menu.classList.remove('hidden'); setTimeout(() =&gt; { menu.classList.remove('opacity-0', 'pointer-events-none'); menu.classList.add('opacity-100', 'pointer-events-auto'); }, 10); icon.textContent = 'close'; if(text) text.textContent = 'CLOSE'; document.body.style.overflow = 'hidden'; } else { menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = ''; }">
+                <span class="font-label-sm text-label-sm uppercase tracking-widest hidden md:block"
+                    id="menu-text">MENU</span>
+                <span class="material-symbols-outlined text-3xl" data-icon="menu" id="menu-icon">menu</span>
+            </button>
+        </div>
+        <!-- Fullscreen Overlay Menu -->
+        <div class="fixed inset-0 bg-surface/95 backdrop-blur-md z-40 overflow-y-auto pt-24 md:pt-36 flex-col transition-all duration-500 opacity-0 pointer-events-none hidden"
+            id="overlay-menu">
+            <div
+                class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl w-full flex-grow flex flex-col justify-center bg-cinematic-cream/30">
+                <div class="flex flex-col items-center mb-xl">
+                    <a class="group flex flex-col items-center gap-md transition-transform hover:scale-105"
+                        href="index.html"
+                        onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">
+                        <img alt="米精靈" class="h-16 md:h-24 w-auto object-contain"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkdIPX92p4NZ_xcrDt82_QIFaqZ6C2ZPJRT1ZlisKAnj52XsvY9w4bwYiVT8di0gqHCcx34wiSxmnx3UkEDnIo5qZRwfW1scmdtRIU8GnBNXRLbavFEwUuIjQVN6_Y6b-KwJwmTSRphyWqNXA47fbQ9emjwK7u_1mpNt0rKo6vjwclGPI1-JL38tveyqjCIwDaKUZxEWzgSzbcrn0Ae_rLHl2O9C3b_4d0at8FlSuZvr-6k8lYHXU7wRKBzwkK4QcnYrvYtReBMqg">
+                        <span
+                            class="font-headline-md text-headline-md text-on-surface uppercase tracking-widest group-hover:text-primary transition-colors">鴻愿首頁</span>
+                    </a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 w-full gap-8">
+                    <div
+                        class="flex flex-col gap-base pt-lg lg:pt-0 lg:px-lg first:pl-0 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+                        <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-sm">探索</span>
+                        <h2
+                            class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">
+                            關於餐廳</h2>
+                        <div class="flex flex-col gap-xs">
+                            <a class="font-body-lg text-body-lg hover:text-primary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="story.html"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">小廚主旨</a>
+                            <a class="font-body-lg text-body-lg hover:text-primary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="environment.html"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">環境照</a>
+                        </div>
+                    </div>
+                    <div
+                        class="flex flex-col gap-base pt-lg lg:pt-0 lg:px-lg lg:border-l border-outline-variant/50 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+                        <span
+                            class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-sm">饗宴</span>
+                        <h2
+                            class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">
+                            目前菜單</h2>
+                        <div class="flex flex-col gap-xs">
+                            <a class="font-body-lg text-body-lg hover:text-secondary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="food.html"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">菜單</a>
+                            <a class="font-body-lg text-body-lg hover:text-secondary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="popular.html"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">熱門品項</a>
+                            <a class="font-body-lg text-body-lg hover:text-secondary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="#"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">手做披薩</a>
+
+                        </div>
+                    </div>
+                    <div
+                        class="flex flex-col gap-base pt-lg lg:pt-0 lg:px-lg lg:border-l border-outline-variant/50 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+                        <span
+                            class="font-label-sm text-label-sm text-primary-container uppercase tracking-widest mb-sm">體驗</span>
+                        <h2
+                            class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">
+                            預約體驗</h2>
+                        <div class="flex flex-col gap-xs">
+                            <a class="font-body-lg text-body-lg hover:text-primary-container transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="#"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">立即訂位</a>
+                            <a class="font-body-lg text-body-lg hover:text-primary-container transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="#"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">包場</a>
+                            <a class="font-body-lg text-body-lg hover:text-primary-container transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="#"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">私廚</a>
+                        </div>
+                    </div>
+                    <div
+                        class="flex flex-col gap-base pt-lg lg:pt-0 lg:px-lg lg:border-l border-outline-variant/50 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+                        <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-sm">預定</span>
+                        <h2
+                            class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">
+                            預定商品</h2>
+                        <div class="flex flex-col gap-xs">
+                        </div>
+                    </div>
+                    <div
+                        class="flex flex-col gap-base pt-lg lg:pt-lg lg:px-lg first:pl-0 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+                        <span
+                            class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-sm">活動</span>
+                        <h2
+                            class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">
+                            活動</h2>
+                        <div class="flex flex-col gap-xs">
+                            <a class="font-body-lg text-body-lg hover:text-secondary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="#"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">包場活動照片</a>
+                            <a class="font-body-lg text-body-lg hover:text-secondary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="#"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">活動繁華</a>
+                        </div>
+                    </div>
+                    <div
+                        class="flex flex-col gap-base pt-lg lg:pt-lg lg:px-lg lg:border-l border-outline-variant/50 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+                        <span
+                            class="font-label-sm text-label-sm text-primary-container uppercase tracking-widest mb-sm">Q.A</span>
+                        <h2
+                            class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">
+                            常見問題</h2>
+                        <div class="flex flex-col gap-xs">
+                            <a class="font-body-lg text-body-lg hover:text-primary-container transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="#"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">加入會員</a>
+                        </div>
+                    </div>
+                    <div
+                        class="flex flex-col gap-base pt-lg lg:pt-lg lg:px-lg lg:border-l border-outline-variant/50 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+                        <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-sm">聯絡</span>
+                        <h2
+                            class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">
+                            聯絡資訊</h2>
+                        <div class="flex flex-col gap-xs">
+                            <a class="font-body-lg text-body-lg hover:text-primary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="#"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">線上客服</a>
+                            <a class="font-body-lg text-body-lg hover:text-primary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="#"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">合作洽談</a>
+                        </div>
+                    </div>
+                    <div
+                        class="flex flex-col gap-base pt-lg lg:pt-lg lg:px-lg lg:border-l border-outline-variant/50 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+                        <span
+                            class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-sm">媒體</span>
+                        <h2
+                            class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">
+                            旅遊推薦</h2>
+                        <div class="flex flex-col gap-xs">
+                            <a class="font-body-lg text-body-lg hover:text-secondary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900"
+                                href="#"
+                                onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">下載專區</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="cinematic-grain"></div>
+    <!-- Lightbox Modal -->
+    <div class="fixed inset-0 z-[100] items-center justify-center bg-cinematic-dark/90 backdrop-blur-sm p-md lg:p-xl transition-all duration-300 hidden"
+        id="lightbox-modal">
+        <button
+            class="absolute top-sm right-sm lg:top-lg lg:right-lg text-white/70 hover:text-white transition-colors z-[110]"
+            id="close-lightbox">
+            <span class="material-symbols-outlined text-[40px]">close</span>
+        </button>
+        <div class="relative w-full h-full flex items-center justify-center" id="lightbox-backdrop">
+            <img alt="Full view"
+                class="max-w-full max-h-full object-contain shadow-2xl transition-transform duration-500 scale-95"
+                id="lightbox-img"
+                src="https://lh3.googleusercontent.com/aida/AP1WRLsQcBXjIkQdRtWu5vWILZ5RYz7El6tfP4WBXSFtVJLL6yrS0MmxYm7pu0VrqDRRgS1bkiWdqPnRlv5db09SEx8_uqYumCJQKZmG0Z58rVSL6XZ5tHBSc2m4ffF-A9P1r7RIGCe2x_7HLoqd3ciME54Cb65yeH60XuLN4Vyym0Fp-Q2_ed9ZU2Cb-71gQCZn-boDX29qlZleGqXPiwBCb9hI2ns6h9T64qzKMh5zVIS8xYQ80SztkIQ5_gk"
+                style="transform: scale(0.95);">
+        </div>
+    </div>
+    <!-- Background Decorative Sketches -->
+    <div class="fixed top-0 left-0 w-full h-full pointer-events-none overflow-hidden opacity-[0.04] z-0">
+        <span class="material-symbols-outlined absolute text-[400px] -top-20 -left-20 plant-sketch"
+            style="font-variation-settings: &quot;wght&quot; 100;">potted_plant</span>
+        <span class="material-symbols-outlined absolute text-[300px] bottom-10 -right-20 plant-sketch"
+            style="font-variation-settings: &quot;wght&quot; 100;">eco</span>
+    </div>
+    <!-- SideNav -->
+
+
+    <main class="lg:ml-[320px] min-h-screen flex flex-col relative z-10">
+        <!-- Left Fixed Content -->
+        <section
+            class="w-full lg:w-[400px] p-margin-mobile lg:p-lg lg:fixed lg:h-screen flex flex-col justify-center bg-transparent">
+            <div class="space-y-md">
+                <div class="flex items-center space-x-sm">
+                    <span class="w-8 h-[1px] bg-primary/40"></span>
+                    <span class="font-label-sm text-label-sm text-primary/70 tracking-[0.2em] uppercase">Popular
+                        items</span>
+                </div>
+                <h2
+                    class="font-display-lg-mobile lg:font-display-lg text-display-lg-mobile lg:text-display-lg text-primary leading-tight">
+                    熱門<div class="">品項</div>
+                </h2>
+                <div class="space-y-sm max-w-[320px]">
+                    <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        在鴻愿小廚，每一寸空間都承載著職人的手作溫度與大地的故事。
+                    </p>
+                    <p class="font-body-md text-body-md text-on-surface-variant/80">
+                        我們將苑裡的慢生活步調與義大利的餐桌美學交織，打造一個讓身心安頓的質感場域。
+                    </p>
+                </div>
+                <div class="pt-lg flex items-center space-x-md">
+                    <div class="font-headline-md text-headline-md text-primary/40 italic" id="slide-counter">
+                        <span class="" id="current-slide">01</span> <span class="text-xs align-middle">/ 15</span>
+                    </div>
+                    <div class="flex-grow h-[1px] bg-outline-variant/40 relative">
+                        <div class="absolute top-0 left-0 h-full bg-primary w-[6.66%] transition-all duration-500"
+                            id="progress-bar" style="width: 6.66667%;"></div>
+                    </div>
+                </div>
+                <!-- Carousel Controls -->
+                <div class="flex items-center space-x-lg pt-md">
+                    <button class="p-base border border-primary/10 rounded-full hover:bg-primary/5 transition-colors"
+                        id="prev-slide">
+                        <span class="material-symbols-outlined text-primary" data-icon="arrow_back">arrow_back</span>
+                    </button>
+                    <button class="p-base border border-primary/10 rounded-full hover:bg-primary/5 transition-colors"
+                        id="next-slide">
+                        <span class="material-symbols-outlined text-primary"
+                            data-icon="arrow_forward">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Right Split Content Area -->
+        <section class="lg:pl-[400px] w-full min-h-screen flex flex-col py-xl px-margin-mobile lg:px-lg space-y-md">
+            <!-- Top Section: Main Carousel -->
+            <div class="w-full h-[50vh] lg:h-[65vh] relative flex-shrink-0">
+                <div class="main-carousel-container w-full h-full flex overflow-x-auto no-scrollbar" id="main-carousel"
+                    style="scroll-snap-type: x mandatory;">
+                    <!-- Slide 1 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Interior Sunset" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuACJJAJXkiLvg1Sz2GYf9OsCJAIka6D5u0UoK_2nOg12VgNRXPbOka7x9SXiN-mNl52EzvIrm41iATDKJGVO1Zwv7R9O6LvCTBSz4bctUpt7h9L8jaj1dD8T0MVO2Yon-2fIEbuapaGIyiNSYM273cYwULTaQSPn8TB8FcHNCxNX1EYHLTiVhpAGaVZrYO_1IV7iPWdwS4iB2s4EZ-UOPmkdpZwrGfbw1d3Jd-D0yiRzZ8Y6EYuzi79e--WT_tL69j3qGl_moY4POHsBQ">
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Chef Library" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmkTPX9hHWoW28GGSInwfceDGND1oc7LGDXbmh3TDm7QnNA7YY4vgFpaEnAUys5ByrwlDVjXGnfFfilk8hXJG517L8aMntb6VLHKcJ_x8f9xWNxXVfquOHXtmFOJ0lduUSubAY6O1RunHsNbm95QPxJOAhwDq8XG6QCE5LS0pO6VEWjXIx1HdThSc8QXY0gT5-frTuYLDiaefIzpiPrEQwQIevy8DMKZpX_0kd4NG3yBAN6agESog3tmyWB6WOj6v7kQeWgvMa6xBYuA">
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Cozy Corner" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE9Bl2eLmQ36IMvUZnUz-SM9uoVPVgmhoeBS92xHFZHQOXY8Qb9VBQf1b5QwwBu-OWM52lzbZ6eIipFFRl4zedaqOmwCAm9DvWOhVoYy3F86B2m7p21YdB3dNIOaPERDZ48iwnmfvChNp8ID6hGADsfY5IJNgc5vW4va9nRHoqmlz5KOaH2JYSZZzOKqdRMuEbQpW9LjAQwdVpu4zqfwvVspdTx531Q39fpoFFL9HHO0Uw2CsbuyZZRlwLDmA23DDE8YgA9oG_K5elxA">
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Entrance" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOKDoZji9hr3zx0q18uZbd4vzcGZuiNeWnXBnw6dJAxcDOD12ioYtwiksGntAFODX5vmwWvw4LmACAJQdqZWgINX0vWT7RR3b_0ZXld2lAgPFzOCB0wAUIVEmXXF_pBFnAN6obAspAvFQgoKOhR5IusVwtQn6fwxG7dJ5JVnhRbUWrpW0Ph8bP8lY1d-NuZJ7v8JWC82j7_wgxCTO_RjvVjhFWzVrs5SFgyUSyyfLaUQFCTWyZBQ8fK1Gj8ONR34oVBIPc21_D7Lxszg">
+                    </div>
+                    <!-- Slide 5 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Quiet Corner Vertical" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLvxKcLEi39SA4sGdJhuvVnOCqFc2sNpQzicSq-urEFNJKRoKjYBwO8Ch1FfWrxKwQbB1BkEki4gv8buuuInlE9KygqtXGLrDwC1Psbff8lVNK2S52UoAokT0iruhJj3ukNmMh3Nmq30z5PubOTzTvMopUgxg5j_u4ikgLBKUdDO4h4l8zLxWuXePafn17AeB-jYtyROl0uWqg7Gcdv0JDU9K23B8DgO171rWrXLUQXp8eMj8dCdSUELDBc">
+                    </div>
+                    <!-- Slide 6 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Communal Table" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLsSsIC-TdnuB_Vzk3e-giBalTM4_0rFIUErYDIo7Mgz-3ocO8-Yx9yp1Rcufs6x6urKgLSlUp-1feZZhFt2GdXjnUB1_UWJ4rnJWm4Q8mtCSHD7_OnHLjvWTfuigVtdS44pY33Pjy4EW_pUhELsb2sABkR7abWJwwT2Q2IkyLZ-zGSdEhBNbknFt7XA8xJPH_RkKXOsiDKYYHchbDYugLEzLJVQXzY1CtUipjyVVHN6i50hz5MnNGVoB_Y">
+                    </div>
+                    <!-- Slide 7 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Window View Rice Fields" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLt-r8FhJ7oUtcyg35QhmqNemVLg2xuelFaWXuDRGJsAnFPgy_L2x7u0WfChMpXOUNpS5moOCO6HX1Msa7ZqXW_n71wPspfmJJOE9Zcdcgsy5fBE1bw9JXh7J5DWOxqwAMVj_wB81WDzqjDPm_64-X0ozSlQMm6YoBmZT5hvIwYlmSS5hSMXC2vvG6rMOUS9e2yG3ew7LlIunWurweQmuLLQ3QWQ8Lh47lOpSIB687uynS8HMYJIPMafQQ">
+                    </div>
+                    <!-- Slide 8 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Rustic Dining" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLsHbYu4eIioSwuLhNMvHV01nDYG3ltBEn6MIMl4P4sg9cfCje54hJSYlY56bMVX--uQBUJbXK2dA_UueFZDY6SymzE4mMHAiqZjqTgvgM1fZQsRjtufv5oiYluDPz_ovSi3E89owQNL8bbySb7ODvYtplXkKPguVwSv6TaJi8l1LHnzmYqRSxTgtaLBFzR12tLM3VTno0C_9yXbZBIsdMPLfDptWDbHJuMZcX2EOwnZr0op5P9RNgzP7_0">
+                    </div>
+                    <!-- Slide 9 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Table Backdrop Rice Fields"
+                            class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLsLizceFmIyMNsjlvQi1dlTcnoGRnVvhx7fSQ37useDWGY6CbvZYZaYjgK3LljwLPwe7hjlRL2s1AhBGwdDAHZiM7GU1q3rjj8Ii14ajvnblMCuxPQk67QJB9_061JY15TND_8mLkOPV4TCq2yPMezaZM9OMPfbLHLj__HH8OXSFfAS9_U8kcrnA1oLVthDWxv3xzy-ychfmMLEYY7aTYo5qN8TczJNy7pBT_CbwIUgLHn6yIsAP3CjBBo">
+                    </div>
+                    <!-- Slide 10 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Pizza Oven Close-up" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLuHGEHCTzDWhjCn9YXAWQR4dxY-qJ7ghqFu00sv_W9AeZu3B8FYA5pVCvMmiEHmMeey72icgOGXPu46u-tjvtbNQHXt1a3RZYD5vr7M_pBlPrJr9xwRCnJG039TlaOaje3rb1GxuF5o4rj_VYQPdYkAOuJPuqQeTxzOrTFzwKS2qwt3w7ZM2rVY-SOaXo838ELihlXTHxZMsQCJKA8LChRcLdbTUsjRtyUrNDjkjp8jQgpFMsOF3OUADkg">
+                    </div>
+                    <!-- Slide 11 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Interior Wide" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLuwG52NpP_u4nMrGD-7AzQ_pByibwKpJBxqfj6zttiamuPa_t2vX0sW1pJbaEOPl-DMbG7ek_8DwDbES1c-b-_5RE-iFmCex7WOo6WnyOXStXTwZpP6nIKFghZOL_xNrwKTUZRvEqMTpPquVvELHifBENro3rCE6VsFawVm6TTKy591Qr6ariudPM7QpS9ZE8DrANvc1FMrQxzG2qUvUM7m14oIcnWcKJrR03-tbQT_ed9JOBFsLyUKA7Y">
+                    </div>
+                    <!-- Slide 12 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Courtyard" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLu0HkgaVgJTK16C4OkIepi08QCY3dWsFBYQo6vURuFO-NxTYnKWwtX1WL2nwXZoPAqdRJ9y9thnZlaJJxq6x8OwR-dg-w_tL-lCFZEMmkf9eAAxbmYW6pmbHw_VoHKqqOj_hzCGx88e_ChroTI3M_HQyu38spHKkmz4EuNm6km1OytfJNxn6nM15c1XLvqh9sAvTj7bFIzj6Z20mxB6Y45bk0B8CyuoHNSadNrq10ew_LojJCLQBuv6GCo">
+                    </div>
+                    <!-- Slide 13 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Table Setting Candle" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLugXVeZY4F_5Y7AdIfkAy-xBTRwWGLvCTeR5cUm5Im0jI4ARv-2jgZtCln3nuNq9vaC_T9UndbR245mBxKhyKEa5Rn2VPDWDm_hhlspR3o0nI1nUvwxSAc4FdDvc9FJ6Tuqo7AkrnrkZfowKlFW7q5_fAmA0rSjiQkDhva1jGIYUc1ozp6zUdqDeG3knDmVlHbJwxuTwGO4tgSZhyQgNA1uI0B8r8Jz8FTrnzP0WT8Ca0oHm5k_SiJKBw">
+                    </div>
+                    <!-- Slide 14 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Window View Detail" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLvj505ffMsEtdnVzyaozhUzV9WpOGlQV42tWXS1U_ZqglFPEzOZ2jIG_HcdXKs7i26sY9OtlgGEOzB4WY648V8M7qI3AichN0QVpYeJQrBC6cIS7sjRE9zpLkq_w0wxlvRWqRqmcwnEaS_CcrMM-7CFY6ix7WTvZQE4vhlr8dJPd-KlG2O0oMZC-YBjWZP59k-tjQub_QH_gvcXRUo9foT9D_KcgdqzTYd4VwpQjV8qnYrbQZu5qNYf8SI">
+                    </div>
+                    <!-- Slide 15 -->
+                    <div class="main-carousel-slide h-full w-full cursor-zoom-in">
+                        <img alt="Tiramisu Scene" class="w-full h-full object-cover shadow-2xl gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLvnUGM59Juj-WLgCjE5U1FBlWM7nm1Sq_YGdE86xLAxoWtq9AZatZHJcI65qf-4zR9AvGLCSDwpyd_g9B3I6nkdCSO4Rj4UXOEam2Z4PuaEKxJdhsv9890o5_ymkzL_HUXI6pdXeMnumV8YUNllfz7l7nwymzgiqfDW-rdwPfwAof5O5bXy5ZxRCwm8ulOM27Gyt7fjrmD5dwQo8eF_eOWcpXNoa-DLVzoMIJHf8xK3uxriVAzf4g90qk0">
+                    </div>
+                </div>
+            </div>
+            <!-- Bottom Section: Thumbnail Carousel -->
+            <div class="w-full h-[80px] lg:h-[120px] overflow-hidden flex items-center">
+                <div class="flex space-x-sm overflow-x-auto no-scrollbar scroll-smooth w-full" id="thumbnail-carousel">
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-active"
+                        onclick="scrollToSlide(0)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLv4J0xynAH-PzpXESS3L3GG-SLQszrSC3tacT_sRRHTNdx6CZ3I3nR8IFj1u9CkJVb7HdisLkjcy-4RncEO2ltt9ariCfYv3c7c1XMDGGSzH5cBEuiVvmY_v9fqpZLoiZlwFqVIUzJdEA9elxf6K40v011YPhMRTZJhHMnMdeXxitlaag64d7Z1CPyfQWNHXFcRAiZ_mWEAyOASIGgavOlEeNjo0iR761KhToxwWulasOXlk04d7d9ANw">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(1)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLsGsxjw8Z4o9-KHoPrD1sAeEello0M6250NrZLW3YbGauyDprdFXiLFzsCqUAaeF4hY1oKBkuZGiCkPeBXCO4tmKd4ptIh4uRstOErlx9RIxiXFWvE8hFZ4BwyO2GFXZaTTs6gAr3PRZXGCWRSrJYx0HvtMn3m9K6HlywdLwD0U6N9wr4BsL9zOt3YNOc-UPzvLkRtldDUjXtVxo6PrMLr4vG70oiBubUBHx9ZB_3kj4SVCv4aO9nGCMeo">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(2)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLvsriryxdFPihzGrpjKTiC4CyylpaRYPP4eMZT39Aq6bpyM77_syRM2i_Qa515dPOyQ8YnP8uCEUtMK_KEdV5TYbOSpFT2LBRF9-EqAHb4qe6cek7_5RtKlCE9mYXhLgXwtxO1swSI64ta0mnfUlBSBEpRr95RD2hiu8gZSHFVKo7qJPkaCzajQgF5mqdA50zJkPbQbbgOckxXKtOlpWXIbw4NK3_gEd8mz5rtkjPxbUnSMuR8_w9LRzQM">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(3)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLsQcBXjIkQdRtWu5vWILZ5RYz7El6tfP4WBXSFtVJLL6yrS0MmxYm7pu0VrqDRRgS1bkiWdqPnRlv5db09SEx8_uqYumCJQKZmG0Z58rVSL6XZ5tHBSc2m4ffF-A9P1r7RIGCe2x_7HLoqd3ciME54Cb65yeH60XuLN4Vyym0Fp-Q2_ed9ZU2Cb-71gQCZn-boDX29qlZleGqXPiwBCb9hI2ns6h9T64qzKMh5zVIS8xYQ80SztkIQ5_gk">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(4)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLvxKcLEi39SA4sGdJhuvVnOCqFc2sNpQzicSq-urEFNJKRoKjYBwO8Ch1FfWrxKwQbB1BkEki4gv8buuuInlE9KygqtXGLrDwC1Psbff8lVNK2S52UoAokT0iruhJj3ukNmMh3Nmq30z5PubOTzTvMopUgxg5j_u4ikgLBKUdDO4h4l8zLxWuXePafn17AeB-jYtyROl0uWqg7Gcdv0JDU9K23B8DgO171rWrXLUQXp8eMj8dCdSUELDBc">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(5)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLsSsIC-TdnuB_Vzk3e-giBalTM4_0rFIUErYDIo7Mgz-3ocO8-Yx9yp1Rcufs6x6urKgLSlUp-1feZZhFt2GdXjnUB1_UWJ4rnJWm4Q8mtCSHD7_OnHLjvWTfuigVtdS44pY33Pjy4EW_pUhELsb2sABkR7abWJwwT2Q2IkyLZ-zGSdEhBNbknFt7XA8xJPH_RkKXOsiDKYYHchbDYugLEzLJVQXzY1CtUipjyVVHN6i50hz5MnNGVoB_Y">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(6)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLt-r8FhJ7oUtcyg35QhmqNemVLg2xuelFaWXuDRGJsAnFPgy_L2x7u0WfChMpXOUNpS5moOCO6HX1Msa7ZqXW_n71wPspfmJJOE9Zcdcgsy5fBE1bw9JXh7J5DWOxqwAMVj_wB81WDzqjDPm_64-X0ozSlQMm6YoBmZT5hvIwYlmSS5hSMXC2vvG6rMOUS9e2yG3ew7LlIunWurweQmuLLQ3QWQ8Lh47lOpSIB687uynS8HMYJIPMafQQ">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(7)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLsHbYu4eIioSwuLhNMvHV01nDYG3ltBEn6MIMl4P4sg9cfCje54hJSYlY56bMVX--uQBUJbXK2dA_UueFZDY6SymzE4mMHAiqZjqTgvgM1fZQsRjtufv5oiYluDPz_ovSi3E89owQNL8bbySb7ODvYtplXkKPguVwSv6TaJi8l1LHnzmYqRSxTgtaLBFzR12tLM3VTno0C_9yXbZBIsdMPLfDptWDbHJuMZcX2EOwnZr0op5P9RNgzP7_0">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(8)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLsLizceFmIyMNsjlvQi1dlTcnoGRnVvhx7fSQ37useDWGY6CbvZYZaYjgK3LljwLPwe7hjlRL2s1AhBGwdDAHZiM7GU1q3rjj8Ii14ajvnblMCuxPQk67QJB9_061JY15TND_8mLkOPV4TCq2yPMezaZM9OMPfbLHLj__HH8OXSFfAS9_U8kcrnA1oLVthDWxv3xzy-ychfmMLEYY7aTYo5qN8TczJNy7pBT_CbwIUgLHn6yIsAP3CjBBo">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(9)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLuHGEHCTzDWhjCn9YXAWQR4dxY-qJ7ghqFu00sv_W9AeZu3B8FYA5pVCvMmiEHmMeey72icgOGXPu46u-tjvtbNQHXt1a3RZYD5vr7M_pBlPrJr9xwRCnJG039TlaOaje3rb1GxuF5o4rj_VYQPdYkAOuJPuqQeTxzOrTFzwKS2qwt3w7ZM2rVY-SOaXo838ELihlXTHxZMsQCJKA8LChRcLdbTUsjRtyUrNDjkjp8jQgpFMsOF3OUADkg">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(10)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLuwG52NpP_u4nMrGD-7AzQ_pByibwKpJBxqfj6zttiamuPa_t2vX0sW1pJbaEOPl-DMbG7ek_8DwDbES1c-b-_5RE-iFmCex7WOo6WnyOXStXTwZpP6nIKFghZOL_xNrwKTUZRvEqMTpPquVvELHifBENro3rCE6VsFawVm6TTKy591Qr6ariudPM7QpS9ZE8DrANvc1FMrQxzG2qUvUM7m14oIcnWcKJrR03-tbQT_ed9JOBFsLyUKA7Y">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(11)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLu0HkgaVgJTK16C4OkIepi08QCY3dWsFBYQo6vURuFO-NxTYnKWwtX1WL2nwXZoPAqdRJ9y9thnZlaJJxq6x8OwR-dg-w_tL-lCFZEMmkf9eAAxbmYW6pmbHw_VoHKqqOj_hzCGx88e_ChroTI3M_HQyu38spHKkmz4EuNm6km1OytfJNxn6nM15c1XLvqh9sAvTj7bFIzj6Z20mxB6Y45bk0B8CyuoHNSadNrq10ew_LojJCLQBuv6GCo">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(12)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLugXVeZY4F_5Y7AdIfkAy-xBTRwWGLvCTeR5cUm5Im0jI4ARv-2jgZtCln3nuNq9vaC_T9UndbR245mBxKhyKEa5Rn2VPDWDm_hhlspR3o0nI1nUvwxSAc4FdDvc9FJ6Tuqo7AkrnrkZfowKlFW7q5_fAmA0rSjiQkDhva1jGIYUc1ozp6zUdqDeG3knDmVlHbJwxuTwGO4tgSZhyQgNA1uI0B8r8Jz8FTrnzP0WT8Ca0oHm5k_SiJKBw">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(13)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLvj505ffMsEtdnVzyaozhUzV9WpOGlQV42tWXS1U_ZqglFPEzOZ2jIG_HcdXKs7i26sY9OtlgGEOzB4WY648V8M7qI3AichN0QVpYeJQrBC6cIS7sjRE9zpLkq_w0wxlvRWqRqmcwnEaS_CcrMM-7CFY6ix7WTvZQE4vhlr8dJPd-KlG2O0oMZC-YBjWZP59k-tjQub_QH_gvcXRUo9foT9D_KcgdqzTYd4VwpQjV8qnYrbQZu5qNYf8SI">
+                    </button>
+                    <button
+                        class="flex-shrink-0 w-[20%] lg:w-[18%] aspect-video thumbnail-btn transition-all duration-300 thumbnail-inactive"
+                        onclick="scrollToSlide(14)">
+                        <img class="w-full h-full object-cover gallery-trigger"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLvnUGM59Juj-WLgCjE5U1FBlWM7nm1Sq_YGdE86xLAxoWtq9AZatZHJcI65qf-4zR9AvGLCSDwpyd_g9B3I6nkdCSO4Rj4UXOEam2Z4PuaEKxJdhsv9890o5_ymkzL_HUXI6pdXeMnumV8YUNllfz7l7nwymzgiqfDW-rdwPfwAof5O5bXy5ZxRCwm8ulOM27Gyt7fjrmD5dwQo8eF_eOWcpXNoa-DLVzoMIJHf8xK3uxriVAzf4g90qk0">
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script>
+        const carousel = document.getElementById('main-carousel');
+        const thumbCarousel = document.getElementById('thumbnail-carousel');
+        const currentSlideEl = document.getElementById('current-slide');
+        const progressBar = document.getElementById('progress-bar');
+        const prevBtn = document.getElementById('prev-slide');
+        const nextBtn = document.getElementById('next-slide');
+        const thumbBtns = document.querySelectorAll('.thumbnail-btn');
+        const totalSlides = 15;
+
+        // Lightbox elements
+        const lightbox = document.getElementById('lightbox-modal');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const closeLightbox = document.getElementById('close-lightbox');
+        const lightboxBackdrop = document.getElementById('lightbox-backdrop');
+
+        function openLightbox(src) {
+            lightboxImg.src = src;
+            lightbox.classList.remove('hidden');
+            lightbox.classList.add('flex');
+            document.body.style.overflow = 'hidden'; // Prevent scroll
+            setTimeout(() => {
+                lightboxImg.style.transform = 'scale(1)';
+            }, 50);
+        }
+
+        function closeLightboxFn() {
+            lightboxImg.style.transform = 'scale(0.95)';
+            lightbox.classList.add('hidden');
+            lightbox.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // Attach click events to all images
+        document.querySelectorAll('.gallery-trigger').forEach(img => {
+            img.addEventListener('click', (e) => {
+                e.stopPropagation();
+                openLightbox(img.src);
+            });
+        });
+
+        closeLightbox.addEventListener('click', closeLightboxFn);
+        lightboxBackdrop.addEventListener('click', (e) => {
+            if (e.target === lightboxBackdrop) closeLightboxFn();
+        });
+
+        // Close on escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) closeLightboxFn();
+        });
+
+        function scrollToSlide(index) {
+            carousel.scrollTo({
+                left: index * carousel.offsetWidth,
+                behavior: 'smooth'
+            });
+        }
+
+        function updateUI() {
+            const index = Math.round(carousel.scrollLeft / carousel.offsetWidth);
+            const currentNum = index + 1;
+
+            // Counter & Progress
+            currentSlideEl.innerText = currentNum.toString().padStart(2, '0');
+            progressBar.style.width = `${(currentNum / totalSlides) * 100}%`;
+
+            // Thumbnail Highlight
+            thumbBtns.forEach((btn, i) => {
+                if (i === index) {
+                    btn.classList.remove('thumbnail-inactive');
+                    btn.classList.add('thumbnail-active');
+                    // Center thumbnail in its view
+                    const scrollPos = btn.offsetLeft - (thumbCarousel.offsetWidth / 2) + (btn.offsetWidth / 2);
+                    thumbCarousel.scrollTo({ left: scrollPos, behavior: 'smooth' });
+                } else {
+                    btn.classList.add('thumbnail-inactive');
+                    btn.classList.remove('thumbnail-active');
+                }
+            });
+        }
+
+        carousel.addEventListener('scroll', () => {
+            updateUI();
+        });
+
+        nextBtn.addEventListener('click', () => {
+            const nextScroll = carousel.scrollLeft + carousel.offsetWidth;
+            if (nextScroll < carousel.scrollWidth) {
+                carousel.scrollTo({ left: nextScroll, behavior: 'smooth' });
+            } else {
+                carousel.scrollTo({ left: 0, behavior: 'smooth' });
+            }
+        });
+
+        prevBtn.addEventListener('click', () => {
+            const prevScroll = carousel.scrollLeft - carousel.offsetWidth;
+            if (prevScroll >= 0) {
+                carousel.scrollTo({ left: prevScroll, behavior: 'smooth' });
+            } else {
+                carousel.scrollTo({ left: carousel.scrollWidth, behavior: 'smooth' });
+            }
+        });
+
+        // Touch/Drag support for main carousel
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+
+        carousel.addEventListener('mousedown', (e) => {
+            isDown = true;
+            startX = e.pageX - carousel.offsetLeft;
+            scrollLeft = carousel.scrollLeft;
+            carousel.style.scrollSnapType = 'none';
+        });
+        carousel.addEventListener('mouseleave', () => {
+            isDown = false;
+            carousel.style.scrollSnapType = 'x mandatory';
+        });
+        carousel.addEventListener('mouseup', () => {
+            isDown = false;
+            carousel.style.scrollSnapType = 'x mandatory';
+        });
+        carousel.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - carousel.offsetLeft;
+            const walk = (x - startX) * 1.5;
+            carousel.scrollLeft = scrollLeft - walk;
+        });
+
+        // Initial UI state
+        window.addEventListener('resize', updateUI);
+        updateUI();
+    </script>
+
+
+
+
+
+
+    <!-- Footer -->
+    <footer class="w-full bg-cinematic-cream border-t border-outline-variant/30 relative">
+        <div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-24 md:py-32">
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-xl items-center">
+                <!-- Left Column: Brand Story Card (60%) -->
+                <div class="lg:col-span-3 lg:pr-12">
+                    <div
+                        class="relative bg-[#fbf9f4] rounded-[28px] shadow-lg hover:shadow-xl transition-all duration-700 aspect-video lg:aspect-auto lg:h-[500px] flex items-center justify-center overflow-hidden group">
+                        <!-- Paper Texture Overlay -->
+                        <div class="absolute inset-0 opacity-[0.03] pointer-events-none"
+                            style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuD1jSZshd2eCJWVJcecmqss1NdrN4DMDGrvfxH3eOSZDfa43LuaV_vgQGJI7Fl2xv-h2ELRb18qiN9nnKXxd9-_WPrOC8bVT2YYDbG2mU6zHMQr_xi4wJt5DQQJcXibd86KgJg6bIViXwy9tEEgD2vAcngeeOzeb92smmRgqkv9XvAg0B60f0uzLpeHkn5OBP_ExiVw0PcmG2ZLhv6blhDyQnJxNdvgp4BYlRY8qvvd6WrfSSTZnW_mKjzPVupfwvwiInHipdJRdVc&quot;);">
+                        </div>
+                        <!-- Animated Logo -->
+                        <div class="relative w-[60%] transform -rotate-2 translate-y-8 animate-float">
+                            <img alt="鴻愿小廚 Logo"
+                                class="w-full h-auto transition-all duration-1000 ease-out animate-in translate-y-0 opacity-100"
+                                id="footer-logo-scroll"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5eZhN2D1kxk5IEflKgdkA7qkddcA2zyaHdVI-d1yEYTa2a7LT0gv1ZJSqnYtnWPDBsh6x3VK9RBYAjpBQVyUC_4pqrzyrsALuVyIFRcqDtv7zUFVZQWDHk0DofmP9-89OH1urseZRfygLGE_unTE39g5PnrKFMByGjlkzknugUagpHaSquYmrl8EpFmLEI1l1w4dysAg15EWqksrat7Xgobm95sdSXTstap_QQ4m8RWb18v8TNF_t_byR87zMKqs57tYN_ZmeVsxqcQ">
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Column: Info Section (40%) -->
+                <div class="lg:col-span-2 flex flex-col gap-12 lg:pl-4">
+                    <!-- Store Info -->
+                    <div class="flex flex-col gap-6">
+                        <h3
+                            class="font-headline-md text-headline-md text-cinematic-green tracking-[0.2em] translate-y-4 transition-all duration-700 animate-in">
+                            店家資訊</h3>
+                        <div class="flex flex-col gap-8">
+                            <a class="group flex items-start gap-4 translate-y-4 transition-all duration-700 delay-100 animate-in"
+                                href="#">
+                                <svg class="w-6 h-6 text-primary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" viewBox="0 0 24 24">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span
+                                    class="font-body-lg text-body-lg text-cinematic-green/80 group-hover:underline underline-offset-8 decoration-primary/20 leading-relaxed">
+                                    苗栗縣苑裡鎮客庄里中山路69號
+                                </span>
+                            </a>
+                            <a class="group flex items-center gap-4 translate-y-4 transition-all duration-700 delay-200 animate-in"
+                                href="tel:037-866006">
+                                <svg class="w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" viewBox="0 0 24 24">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z">
+                                    </path>
+                                </svg>
+                                <span
+                                    class="font-body-lg text-body-lg text-cinematic-green/80 group-hover:text-primary transition-colors leading-relaxed">
+                                    037-866006
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Opening Hours -->
+                    <div class="flex flex-col gap-6">
+                        <h3
+                            class="font-headline-md text-headline-md text-cinematic-green tracking-[0.2em] translate-y-4 transition-all duration-700 delay-300 animate-in">
+                            營業時間</h3>
+                        <div
+                            class="flex flex-col gap-6 font-body-lg text-body-lg text-cinematic-green/80 tracking-wide">
+                            <div class="space-y-2 translate-y-4 transition-all duration-700 delay-400 animate-in">
+                                <p class="font-bold text-cinematic-green">週一、週三至週日</p>
+                                <div class="flex flex-col gap-1 pl-4 border-l border-outline-variant/30">
+                                    <p class="">Lunch <span class="mx-2 text-outline">—</span> 11:00 – 14:30</p>
+                                    <p class="">Dinner <span class="mx-2 text-outline">—</span> 17:00 – 21:00</p>
+                                </div>
+                            </div>
+                            <div class="mt-4 translate-y-4 transition-all duration-700 delay-500 animate-in">
+                                <div
+                                    class="inline-flex bg-[#a6192e] text-white px-6 py-2 rounded-full shadow-md transform -rotate-1 hover:rotate-0 transition-transform cursor-default">
+                                    <span class="font-label-sm uppercase tracking-widest">Closed on Tuesdays /
+                                        每週二公休</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

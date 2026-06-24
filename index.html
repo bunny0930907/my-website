@@ -1,0 +1,479 @@
+<!DOCTYPE html><html class="light" lang="zh-TW" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>鴻愿小廚 - 品味真誠的義式靈魂</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;700&amp;family=Manrope:wght@300;400;500;700&amp;family=Zeyada&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#574500",
+                    "surface-tint": "#b02b39",
+                    "tertiary-fixed": "#ffe088",
+                    "charcoal-glow": "rgba(26, 28, 25, 0.45)",
+                    "surface-bright": "#fbf9f4",
+                    "surface-container-high": "#eae8e3",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#e0bfbe",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "inverse-on-surface": "#f2f1ec",
+                    "on-primary-container": "#ff8487",
+                    "tertiary-container": "#cba72f",
+                    "secondary-fixed": "#bcf1ad",
+                    "primary": "#580010",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#bcf1ad",
+                    "on-secondary-fixed-variant": "#23501e",
+                    "on-primary": "#ffffff",
+                    "cinematic-cream": "#faf9f6",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "secondary": "#3b6934",
+                    "cinematic-green": "#2d4739",
+                    "on-primary-fixed": "#400009",
+                    "background": "#fbf9f4",
+                    "surface": "#fbf9f4",
+                    "on-surface-variant": "#594141",
+                    "secondary-fixed-dim": "#a0d493",
+                    "tertiary": "#735c00",
+                    "on-secondary-fixed": "#002201",
+                    "inverse-surface": "#30312e",
+                    "outline": "#8c7070",
+                    "cinematic-dark": "#1a1c19",
+                    "on-background": "#1b1c19",
+                    "surface-container-highest": "#e4e2dd",
+                    "surface-dim": "#dbdad5",
+                    "surface-container-low": "#f5f3ee",
+                    "inverse-primary": "#ffb3b3",
+                    "gold-glow": "rgba(212, 175, 55, 0.08)",
+                    "surface-container": "#f0eee9",
+                    "error": "#ba1a1a",
+                    "primary-fixed": "#ffdad9",
+                    "primary-container": "#81001c",
+                    "on-surface": "#1b1c19",
+                    "on-error": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#416f39",
+                    "on-primary-fixed-variant": "#8e0e24",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-tertiary-container": "#4e3d00",
+                    "primary-fixed-dim": "#ffb3b3",
+                    "surface-variant": "#e4e2dd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem",
+                    "3xl": "1.5rem"
+            },
+            "spacing": {
+                    "lg": "48px",
+                    "xs": "4px",
+                    "sm": "12px",
+                    "md": "24px",
+                    "margin-mobile": "16px",
+                    "xl": "80px",
+                    "margin-desktop": "64px",
+                    "base": "8px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["EB Garamond"],
+                    "headline-lg": ["EB Garamond"],
+                    "display-lg-mobile": ["EB Garamond"],
+                    "headline-md": ["EB Garamond"],
+                    "display-lg": ["EB Garamond"],
+                    "label-sm": ["Manrope"],
+                    "label-xs": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "body-lg": ["Manrope"],
+                    "handwriting": ["Zeyada", "cursive"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "1.1", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "display-lg": ["88px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "label-xs": ["10px", {"lineHeight": "1.0", "letterSpacing": "0.2em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "300"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "300"}]
+            }
+          },
+        },
+      }
+    </script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center py-2 md:py-4">
+<div class="w-10 md:w-24"></div>
+<a class="flex items-center h-auto py-2 relative z-50" href="#"></a>
+<button class="flex items-center gap-xs md:gap-sm text-on-surface hover:text-primary transition-colors relative z-50 p-xs w-10 md:w-24 justify-end" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); if (menu.classList.contains('hidden')) { menu.classList.remove('hidden'); setTimeout(() =&gt; { menu.classList.remove('opacity-0', 'pointer-events-none'); menu.classList.add('opacity-100', 'pointer-events-auto'); }, 10); icon.textContent = 'close'; if(text) text.textContent = 'CLOSE'; document.body.style.overflow = 'hidden'; } else { menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = ''; }">
+<span class="font-label-sm text-label-sm uppercase tracking-widest hidden md:block" id="menu-text">MENU</span>
+<span class="material-symbols-outlined text-3xl" data-icon="menu" id="menu-icon">menu</span>
+</button>
+</div>
+<!-- Fullscreen Overlay Menu -->
+<div class="fixed inset-0 bg-surface/95 backdrop-blur-md z-40 overflow-y-auto pt-24 md:pt-36 flex-col transition-all duration-500 opacity-0 pointer-events-none hidden" id="overlay-menu">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl w-full flex-grow flex flex-col justify-center bg-cinematic-cream/30">
+<div class="flex flex-col items-center mb-xl">
+<a class="group flex flex-col items-center gap-md transition-transform hover:scale-105" href="#" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">
+<img alt="米精靈" class="h-16 md:h-24 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkdIPX92p4NZ_xcrDt82_QIFaqZ6C2ZPJRT1ZlisKAnj52XsvY9w4bwYiVT8di0gqHCcx34wiSxmnx3UkEDnIo5qZRwfW1scmdtRIU8GnBNXRLbavFEwUuIjQVN6_Y6b-KwJwmTSRphyWqNXA47fbQ9emjwK7u_1mpNt0rKo6vjwclGPI1-JL38tveyqjCIwDaKUZxEWzgSzbcrn0Ae_rLHl2O9C3b_4d0at8FlSuZvr-6k8lYHXU7wRKBzwkK4QcnYrvYtReBMqg">
+<span class="font-headline-md text-headline-md text-on-surface uppercase tracking-widest group-hover:text-primary transition-colors">鴻愿首頁</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 w-full gap-8"><div class="flex flex-col gap-base pt-lg lg:pt-0 lg:px-lg first:pl-0 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-sm">探索</span>
+<h2 class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">關於餐廳</h2>
+<div class="flex flex-col gap-xs">
+<a class="font-body-lg text-body-lg hover:text-primary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="story.html" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">小廚主旨</a>
+<a class="font-body-lg text-body-lg hover:text-primary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="environment.html" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">環境照</a>
+</div>
+</div>
+<div class="flex flex-col gap-base pt-lg lg:pt-0 lg:px-lg lg:border-l border-outline-variant/50 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-sm">饗宴</span>
+<h2 class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">目前菜單</h2>
+<div class="flex flex-col gap-xs">
+<a class="font-body-lg text-body-lg hover:text-secondary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="food.html" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">菜單</a>
+<a class="font-body-lg text-body-lg hover:text-secondary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="popular.html" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">熱門品項</a>
+<a class="font-body-lg text-body-lg hover:text-secondary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="#" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">手做披薩</a>
+
+</div>
+</div>
+<div class="flex flex-col gap-base pt-lg lg:pt-0 lg:px-lg lg:border-l border-outline-variant/50 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+<span class="font-label-sm text-label-sm text-primary-container uppercase tracking-widest mb-sm">體驗</span>
+<h2 class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">預約體驗</h2>
+<div class="flex flex-col gap-xs">
+<a class="font-body-lg text-body-lg hover:text-primary-container transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="#" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">立即訂位</a>
+<a class="font-body-lg text-body-lg hover:text-primary-container transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="#" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">包場</a>
+<a class="font-body-lg text-body-lg hover:text-primary-container transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="#" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">私廚</a>
+</div>
+</div>
+<div class="flex flex-col gap-base pt-lg lg:pt-0 lg:px-lg lg:border-l border-outline-variant/50 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-sm">預定</span>
+<h2 class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">預定商品</h2>
+<div class="flex flex-col gap-xs">
+</div>
+</div>
+<div class="flex flex-col gap-base pt-lg lg:pt-lg lg:px-lg first:pl-0 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-sm">活動</span>
+<h2 class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">活動</h2>
+<div class="flex flex-col gap-xs">
+<a class="font-body-lg text-body-lg hover:text-secondary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="#" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">包場活動照片</a>
+<a class="font-body-lg text-body-lg hover:text-secondary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="#" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">活動繁華</a>
+</div>
+</div>
+<div class="flex flex-col gap-base pt-lg lg:pt-lg lg:px-lg lg:border-l border-outline-variant/50 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+<span class="font-label-sm text-label-sm text-primary-container uppercase tracking-widest mb-sm">Q.A</span>
+<h2 class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">常見問題</h2>
+<div class="flex flex-col gap-xs">
+<a class="font-body-lg text-body-lg hover:text-primary-container transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="#" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">加入會員</a>
+</div>
+</div>
+<div class="flex flex-col gap-base pt-lg lg:pt-lg lg:px-lg lg:border-l border-outline-variant/50 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-sm">聯絡</span>
+<h2 class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">聯絡資訊</h2>
+<div class="flex flex-col gap-xs">
+<a class="font-body-lg text-body-lg hover:text-primary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="#" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">線上客服</a>
+<a class="font-body-lg text-body-lg hover:text-primary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="#" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">合作洽談</a>
+</div>
+</div>
+<div class="flex flex-col gap-base pt-lg lg:pt-lg lg:px-lg lg:border-l border-outline-variant/50 bg-white/40 backdrop-blur-2xl rounded-2xl p-6 shadow-sm border border-white/20 hover:bg-white/60 transition-all duration-300 group/column">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-sm">媒體</span>
+<h2 class="font-headline-lg text-headline-lg mb-xs text-zinc-900 border-b-2 border-transparent group-hover/column:border-[#d4af37]/50">旅遊推薦</h2>
+<div class="flex flex-col gap-xs">
+<a class="font-body-lg text-body-lg hover:text-secondary transition-colors text-zinc-700 leading-relaxed group-hover/column:text-zinc-900" href="#" onclick="const menu = document.getElementById('overlay-menu'); const icon = document.getElementById('menu-icon'); const text = document.getElementById('menu-text'); menu.classList.add('opacity-0', 'pointer-events-none'); menu.classList.remove('opacity-100', 'pointer-events-auto'); setTimeout(() =&gt; { menu.classList.add('hidden'); }, 500); icon.textContent = 'menu'; if(text) text.textContent = 'MENU'; document.body.style.overflow = '';">下載專區</a>
+</div>
+</div></div>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative w-full h-[80vh] min-h-[600px] flex items-center justify-center overflow-hidden"><div class="absolute -top-12 -right-12 z-20 pointer-events-none overflow-visible"><img alt="" class="w-64 md:w-96 opacity-25 transform rotate-45" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBycHslM-JfRVvPBcwfdLRylLtbz_tIw5nUzViCNw2Vtymit4GDVgLth4335BdNoMGK_NpILbhuC7cxVntWtGTHxSzfJm97zCoUYQmJJcjpEagCk649han04iy7ZsIC-X3WeDytj3vNksxgivecvd1j9yyAKRrIjMbT2InAbI3J1h1UAUWZ_xIypptaqQOcRcSJ0tkd9UQVrJroXZHygZYGg0fNFDwcQOasrwbA4JvpqaP1fynB_4lYKuCppGlEajbn2wxyN3_2m8Y"></div>
+<div class="absolute inset-0 z-0 flex hero-slider-container overflow-x-hidden scroll-smooth" id="heroSlider">
+<div class="flex-shrink-0 w-full h-full bg-cover bg-center" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAVaQVD7hG8fL1OFy2BTfSu5ALkmNgBrUn1MMa6hqpUJ4kCKBjb_kWjO4gOgRwNmvRHQYQfflWgyiimr9VZQH2Sqfl8tuiWfWrj7d6YjUBBdodVm80vnfLBJFLVUdBa7REoTlFlFRhvJBv_gySYSCIazOD593QGGN1fbrHILEoOxkSkPFc6P90vqqLSlo7sMsOVbo5Qvrmda7KSzFGM9jmiXTd0Idij0mm9IDycLK6rzNiP78BZS-MB20nKj4RQyf90VwIyVXfIW0eYhA&quot;);"></div>
+<div class="flex-shrink-0 w-full h-full bg-cover bg-center" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuB-iEOnLD5C8t4gZMBnbbvZ26UrTMSeU9_b7wVkEpMsZpKCuaR0qrFXyBV6jk6O8-XbPzh0Y9EOBo36ZXlH7qayC__DwbwBMYzmKx6E0TBK-G-9oasOdzlanHQ6GA4w3m0VwScX0EdelQ8-krfZ940JgWDCod99FCaB-uwXFIkSlACMja48NDM2EYK5MN5HZmwKQD1Mxp7J25ijCJ2pgp4bY7CMRe_CkoOvvC50ZX37--3VRHt-Kc3Oq56J9UEkNYelaCsOPYBONJl4GA&quot;);"></div>
+<div class="flex-shrink-0 w-full h-full bg-cover bg-center" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAyPn-tocZMHDSVQO4Fflzns4J5U4wwq9OzerlG-iHWGlMB7zIZDaxyBHBYLFrcrXlgIinTkdW57xhb0cmTyqqzZXzCf-4VKnMFUx1N9yNbX6mvRn6HZW4tG2qbAN5sux3aF2BpJzk9UbXxUlZak1VAKwMbfe6nMBTLLMWXJrc6FqWRU1D4mfgQCDFs2s-TQ6ftgjwZZ6nuKRi9Ao3h82O9B_EaBlEvFDBxYgQOq1rQZCD-RKOf-IfqEgI7uu0YOjYEsH4kmQMAKUiI-g&quot;);"></div>
+</div>
+<div class="absolute inset-0 z-10 bg-charcoal-glow"></div>
+<div class="absolute inset-0 z-10 flex items-center justify-center opacity-10 pointer-events-none select-none">
+<span class="font-display-lg text-[20vw] text-on-tertiary whitespace-nowrap tracking-tighter">HONG YUAN</span>
+</div>
+<div class="relative z-20 max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop text-center flex flex-col items-center gap-lg">
+<h1 class="font-display-lg text-display-lg text-on-primary drop-shadow-md">鴻愿小廚</h1>
+<p class="font-body-lg text-body-lg text-surface-container-lowest max-w-2xl text-center">
+                    在鴻愿小廚，我們將傳統義大利食譜與在地新鮮食材完美結合，為您呈獻最純粹的味覺饗宴。
+                </p>
+</div>
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 z-30 flex gap-sm" id="heroDots">
+<button class="w-2.5 h-2.5 rounded-full bg-on-tertiary transition-all duration-300" onclick="goToHeroSlide(0)" style="opacity: 0.4;"></button>
+<button class="w-2.5 h-2.5 rounded-full bg-on-tertiary/40 hover:bg-on-tertiary transition-all duration-300" onclick="goToHeroSlide(1)" style="opacity: 1;"></button>
+<button class="w-2.5 h-2.5 rounded-full bg-on-tertiary/40 hover:bg-on-tertiary transition-all duration-300" onclick="goToHeroSlide(2)" style="opacity: 0.4;"></button>
+</div>
+</section>
+<!-- About Us Section -->
+<section class="relative py-xl md:py-margin-desktop overflow-hidden bg-[#fbf9f4]">
+<!-- Subtle Paper Texture Overlay -->
+<div class="absolute inset-0 opacity-[0.05] pointer-events-none"></div>
+<!-- Soft Gradient Transition -->
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-surface/30 to-surface pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop relative z-10"><div class="relative flex flex-col lg:flex-row items-center lg:items-start">
+<!-- Image Container (Takes up full width on mobile, half on desktop) -->
+<div class="w-full lg:w-3/4 relative z-0">
+<div class="absolute -inset-4 bg-primary/5 rounded-[60px] blur-3xl opacity-50"></div>
+<img alt="Fresh Italian ingredients" class="relative w-full aspect-[16/9] lg:aspect-[4/3] object-cover rounded-[2px] shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT6D5r4pjIXBHyInYmCSdCZg4HYYayJiC_KfSR_xMu_Td_MXe9QwtWUIjaLUb8IBfKXtsBFiMW18rP4RikOR7L3woli7gnEcBFakUzfyLFNfklMg_cyeHtbKEfQqKuCFwfjGLdhsL9amgZ3I6J6kkVr6TB6en507OUxW3wzAFmQxx2ksln-aAL05u_dFtUHfSXrFNLHHFb-kBDJKXiwi8iiFESEKXy8ECUbcw5Dl4FieuENGf1nF4QWzLb9_QDygYLFN9RUjSszbOhWQ">
+</div>
+<!-- White Floating Editorial Card -->
+<div class="w-full lg:w-1/2 bg-white shadow-2xl p-8 md:p-16 lg:p-20 rounded-sm relative z-20 lg:-ml-32 lg:mt-32 transform transition-all duration-500">
+<div class="flex flex-col gap-lg">
+<div class="flex flex-col gap-sm">
+<div class="flex flex-col gap-xs">
+<span class="font-handwriting text-3xl text-primary/40 tracking-widest italic">Local Taste</span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em]">關於我們</span>
+</div>
+<h2 class="font-headline-lg text-[40px] md:text-[56px] leading-[1.1] text-on-surface">主廚的故事</h2>
+</div>
+<div class="flex flex-col gap-md relative">
+<!-- Expandable Content Wrapper -->
+<div class="story-content-wrapper" id="storyWrapper">
+<div class="flex flex-col gap-md">
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">來自苗栗苑裡的我，從小在農村與海風之間長大。土地的氣息、海洋的鮮味，以及純樸的人情味，成為我對料理最初的記憶。苑裡不只是我的家鄉，更是孕育我味覺與生活態度的地方，也讓我深深相信——真正好的料理，來自對食材與土地的尊重。</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">我一直熱愛鄉村生活，也特別喜歡義大利餐桌文化所帶來的溫暖與真誠。義大利料理其實與農村精神非常相似，不追求過度華麗，而是透過最自然的食材、最純粹的調味，把人與人之間的情感，凝聚在每一道料理之中。這樣的理念，也成為我學習料理一路以來最深的共鳴。</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">離開家鄉到城市學藝後，我在不同環境中不斷磨練技術、累積經驗，學習如何在傳統與創新之間找到平衡。無論走到哪裡，我始終沒有忘記自己來自苑裡，也一直希望有一天，能透過料理，把故鄉的味道與故事分享給更多人。</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">很幸運地，我來到了「鴻愿小廚」。這裡不只是工作的地方，更像是一個能自由展現料理理念與溫度的舞台。我希望透過每一道菜，讓來到這裡的客人，都能感受到土地的溫暖、海洋的鮮味，以及一位農村孩子對料理最真誠的初心。</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">對我而言，料理不只是技術，更是一種生活態度。從苑裡出發，帶著對自然的熱愛與對料理的堅持，我希望用最純粹、最有溫度的味道，陪伴每一位來到餐桌前的人。</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">每一道料理，都是我們對自然的敬意，也是對您味蕾的最真誠承諾。在這裡，用餐不僅是填飽肚子，更是一場體驗生活美學的旅程。</p>
+</div>
+<!-- Visual Fade Overlay -->
+<div class="story-fade-overlay"></div>
+</div>
+<!-- Read More Toggle Button -->
+<div class="mt-4">
+<button class="group inline-flex items-center gap-sm text-primary font-label-sm uppercase tracking-widest transition-all" id="readMoreBtn" onclick="toggleStory()">
+<span class="border-b border-primary/20 group-hover:border-primary transition-all" id="readMoreText">閱讀更多 +</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div><div class="absolute -bottom-10 -right-8 md:right-0 md:bottom-20 z-10 pointer-events-none opacity-20 w-[200px] md:w-[250px] animate-slow-float">
+<img alt="Crab Illustration" class="w-full h-auto grayscale brightness-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr_acUCA8uVcwK1-uBwJIYeI_gw2iHBzajoIDX8YWO72qJL7tjGQIdEltbSyq6TLE3FMIor8uo0uWKpGOWu-Ns43rw7BmqsljR79j7muWCMbruDk5OomgTzJ5z2zhObBt532wMRasX68SOJQ8WKFELD00903vdMYsFKzU26iPjswuEEKUP7ii8F7W44JjRZWejJoyJ8xpM0kga7WqNw-hH5K0WpcPae0uTcFfeR5njHXhUPmNigeRgCBarl6wS2uAZRjkNxrWpWNU">
+</div></div><div class="absolute -left-20 md:left-0 z-0 pointer-events-none opacity-30 w-[300px] md:w-[600px] mix-blend-multiply filter animate-float top-[1500px] md:top-[1600px]">
+<img alt="Lobster Illustration" class="w-full h-auto transform -rotate-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuwQqn5siCo3LEDY9D45mRHK6RVEVivVnV2m8YOJ1F7Um-HTNMHzNVY3exQF0gbZ7ERvFwvrGYYRpiSpfcYRP5PLIj3bPIZmceAUCnc9jUlwHOULxhnY64HXrDMSlO12Y_viR7nOQlU24ZpT0PIb32onaEoz4VRyPYkDCR0oB6jhswXNd7O3cduSVHaqNOy6NOkqxw5JvPz8sQZCHBOqipxSzcbWqbwQZs-oezNpFNs54RinwP0PByuUZy_3vPSpl3ObdRDL3liXM">
+</div>
+</section>
+<!-- Editorial Carousel Section (Seasonal Selection) -->
+<section class="py-xl bg-surface relative overflow-visible">
+<div class="max-w-[1440px] mx-auto">
+<!-- Header -->
+<div class="flex flex-col md:flex-row justify-between items-end px-margin-mobile md:px-margin-desktop mb-lg md:mb-xl">
+<div class="flex flex-col gap-sm relative">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-[0.2em]">主廚推薦</span>
+<h2 class="font-headline-lg text-[48px] md:text-[56px] text-on-surface leading-none">熱門菜餚</h2>
+</div>
+<!-- Navigation Controls -->
+<div class="hidden md:flex gap-md mt-lg md:mt-0">
+<button class="w-14 h-14 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:bg-primary hover:text-on-primary hover:border-primary transition-all duration-300" id="prevDish">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-14 h-14 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:bg-primary hover:text-on-primary hover:border-primary transition-all duration-300" id="nextDish">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<!-- Carousel Area -->
+<div class="absolute -top-16 right-0 md:right-12 z-0 pointer-events-none opacity-40 mix-blend-multiply" style="overflow: visible; z-index: 100; right: 250px; top: -214px;">
+<img alt="義大利麵插畫" class="w-[400px] md:w-[500px] h-auto transform rotate-[-5deg] grayscale brightness-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR-sST_OEbTsFREbZjfxGFSLzKNzH7L55e9sjc8DmzzXQVEbDKRwVGRLbJzSQXOtGOo5y2yfeetZLcjZh-9pkvMyiJyqQauLEx2HggIbSNn0ED3a6knQcUkVRVbUVHvp7Y155MNxhIPRP48KabZz7HISbVVXclgyG9Q3PZRHtOOqDDk8gSeYwSYJDDk2jjc6TyIpcQwgDaqLJZzVMP8jwt1ESjOEJKqVSjFqJuFRL5BZb48uELSadzmxNIqBSv0iCi1AS5LxACn_Q">
+</div><div class="carousel-wrapper relative pl-margin-mobile md:pl-margin-desktop">
+<div class="carousel-container flex overflow-x-auto gap-lg md:gap-[40px] pb-lg cursor-grab active:cursor-grabbing" id="dishCarousel">
+<!-- Card 1: Pasta -->
+<div class="carousel-item w-[85vw] md:w-[calc(33.333%-27px)] group">
+<div class="flex flex-col gap-md transition-transform duration-500 group-hover:-translate-y-2">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-700">
+<img alt="Handmade Pasta" class="w-full h-full object-cover transform transition-transform duration-1000 scale-100 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqxQPT23heDYOlycpZ21QGT1uqt-u-w6VsrLeX_ssjZYr9POTRvgnOgtpVkwnD4HD9JZXIfP_iV069-9UhrFhn1POJoPyzNgT-FLY2UAw0IUWVjScetzuOSsAkJwYKKs2vBJZRIYbk9jwEvStuURl4PK5rQydq-GX4FUG3rd35CE9n098JIJn1ckB4ho3olljg0dFEwpw_GcuBM0aAjGfUyHdUdE7eg93FPK9iJzScv375XjzVkEGCi_8yJ76ODGFiSlsD6eVX5EKKtQ">
+</div>
+<div class="flex flex-col gap-xs px-2">
+<span class="font-label-xs text-label-xs text-primary uppercase tracking-widest">義大利麵</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">漁夫茄汁海鮮義大利麵</h3>
+
+</div>
+</div>
+</div>
+<!-- Card 2: Pizza (Offset Staggered Height) -->
+<div class="carousel-item w-[85vw] md:w-[calc(33.333%-27px)] group pt-lg md:pt-16">
+<div class="flex flex-col gap-md transition-transform duration-500 group-hover:-translate-y-2">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-700">
+<img alt="Wood-fired Pizza" class="w-full h-full object-cover transform transition-transform duration-1000 scale-100 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2Q-ceFORSN4xPsKXB_XKPjvsxaf6xgGBLblSZDI2cx4DIXSo38OxFkpozfmp4QYTwLBGB-t0syAK-0GV0AV8KaH8KVOgxNg984QbhDS3MfWOUMwQ2tYeoQvJOEdwK_Jvhi1TeebULarXhW-Ez4NWpnLAwaJagn_F1kVklIx3KHUJyzSCEhTeVxAfTSgOiYSr48vxh4y2QwTULiwFrInUXbKrmSeSWcE5Fbh6cpbXd-I7wgRz5uSq2GeBguhMv_IntMEfQPFt2ycL4_g">
+</div>
+<div class="flex flex-col gap-xs px-2">
+<span class="font-label-xs text-label-xs text-primary uppercase tracking-widest">排餐</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">逆烤菲力牛排</h3>
+<div class="flex justify-between items-center mt-xs">
+
+
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3: Tiramisu -->
+<div class="carousel-item w-[85vw] md:w-[calc(33.333%-27px)] group">
+<div class="flex flex-col gap-md transition-transform duration-500 group-hover:-translate-y-2">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-700">
+<img alt="Tiramisu" class="w-full h-full object-cover transform transition-transform duration-1000 scale-100 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADggqRd_UIhAlTG7Wc9KrrO_T4rJkSd1REC7taqej_9Kgy4Wl4iCLB_xGaVU4cc9C7_YKC_-p_hsmP6M01YerycNAVaX2K856HO45pGowHP5pLmFnZwQPcrxPAx3EC_HFOkv7KbY4xNIFi0tUsgqgqvBzSrgFe2r4Nj_2jjfwFSCXLnLRAVFNaO5gF2hhAg5nwPS4yxaqE9IyLl0b2iuzk8BGIt-c5N5Owou1aYD57ux6vSKquH4luVmi2Kdxzf_GBS2vTBo840N89HQ">
+</div>
+<div class="flex flex-col gap-xs px-2">
+<span class="font-label-xs text-label-xs text-primary uppercase tracking-widest">燉飯</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">深海墨魚海鮮燉飯</h3>
+<div class="flex justify-between items-center mt-xs">
+
+
+</div>
+</div>
+</div>
+</div>
+<!-- Spacer for overflow hinting -->
+<div class="carousel-item w-1 md:w-margin-desktop flex-shrink-0"></div>
+<!-- Card 4: Lasagna -->
+<div class="carousel-item w-[85vw] md:w-[calc(33.333%-27px)] group">
+<div class="flex flex-col gap-md transition-transform duration-500 group-hover:-translate-y-2">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-700">
+<img alt="Classic Lasagna" class="w-full h-full object-cover transform transition-transform duration-1000 scale-100 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcGxqzq6tT20vvVauA-AAcx9LkPItr_bbpA8XLUiAQdwYxuvWX360IZI3jOnr7Lb0Gfwf4kiKrqkiV1gSXCb3lYFJpQdk-CnEln8uve2mEPcQjLKtaSpCfX9fYQb8MVtqWoot6w_JVDUnt0yfamDwkQxr8ZO3SuIXh9x-iLaagBDb2kFIdeE6I1KRPb7_8Y-Dk68tslwkMnSLIbbA63XaGhXDDYCUKRVLG95YGUOanvFY_ytA6JfuQzYvd9t1mqhZGCe2qR6xrgD_Pmg">
+</div>
+<div class="flex flex-col gap-xs px-2">
+<span class="font-label-xs text-label-xs text-primary uppercase tracking-widest">小點</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">小廚秘製雞翅</h3>
+<div class="flex justify-between items-center mt-xs">
+
+
+</div>
+</div>
+</div>
+</div>
+<!-- Card 5: Caprese Salad -->
+<div class="carousel-item w-[85vw] md:w-[calc(33.333%-27px)] group pt-lg md:pt-16">
+<div class="flex flex-col gap-md transition-transform duration-500 group-hover:-translate-y-2">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-700">
+<img alt="Caprese Salad" class="w-full h-full object-cover transform transition-transform duration-1000 scale-100 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKIBrB3PFFFCSycff03Nfush9MTu0b9HyZunvziW8qrD5DBIxPcZyQRZSMZOLgTgGdCXc6-6Cmmaw7CsllA6qbIRce83dbVEo5HntbF9znl8iP_nIrWK8Raq9ooaZk_dO7U6J3fM48lruMzm1q25OGkwaLEMu95tml4w1czd5L-LiKJUfB1Bp6cjV2hIUjrVHOJvs_eIL35TVxTyEAIju-TjLndGCqLIqx1L9PenHRfmFHAmdFl3pFoh5ZZWpb09ZoBHmtQvUxsKvHJA">
+</div>
+<div class="flex flex-col gap-xs px-2">
+<span class="font-label-xs text-label-xs text-primary uppercase tracking-widest">披薩</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">鹹豬肉披薩</h3>
+<div class="flex justify-between items-center mt-xs">
+
+
+</div>
+</div>
+</div>
+</div>
+<!-- Card 6: Lava Cake -->
+<div class="carousel-item w-[85vw] md:w-[calc(33.333%-27px)] group">
+<div class="flex flex-col gap-md transition-transform duration-500 group-hover:-translate-y-2">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-700">
+<img alt="Lava Cake" class="w-full h-full object-cover transform transition-transform duration-1000 scale-100 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZwdN-1AIViJoTwnV721FhRVocJRFEC148v3KzEoIpGwZyfIHHhXRmqZeiWjecPgVZTwOX9ex1OXW_UglBQMn9GOJygADuykx0GroyQKNgewNqVyYvxzpq1rb4seZ5EZPMa43qMBWBOQB1bSv1Fb-oKl3N1c6nGcn7msNoKRR9x1N_GmZjJncbBnrIDktmzyZ1235NLiKY7kc5UcC6rbVWFrcDn7289Lc1HCtZdLcfdVLWRWEmzRNk-Pe8O15_BTIJlTV8UzqhqtzRGw">
+</div>
+<div class="flex flex-col gap-xs px-2">
+<span class="font-label-xs text-label-xs text-primary uppercase tracking-widest">超級組合套餐</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">透抽奶油麵</h3>
+
+</div>
+</div>
+</div></div>
+</div>
+<div class="flex justify-center mt-xl md:hidden">
+<div class="flex gap-sm" id="dishPagination">
+<div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-outline-variant"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-outline-variant"></div>
+</div>
+</div>
+<div class="text-center mt-xl px-margin-mobile">
+</div>
+</div>
+</section>
+<!-- Local Recommendation -->
+<section class="py-xl px-margin-mobile md:px-margin-desktop bg-surface-container-low border-t border-outline-variant">
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-cinematic-cream border-t border-outline-variant/30 relative"><div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-24 md:py-32"><div class="grid grid-cols-1 lg:grid-cols-5 gap-xl items-center"><!-- Left Column: Brand Story Card (60%) -->
+<div class="lg:col-span-3 lg:pr-12">
+<div class="relative bg-[#fbf9f4] rounded-[28px] shadow-lg hover:shadow-xl transition-all duration-700 aspect-video lg:aspect-auto lg:h-[500px] flex items-center justify-center overflow-hidden group">
+<!-- Paper Texture Overlay -->
+<div class="absolute inset-0 opacity-[0.03] pointer-events-none" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuD1jSZshd2eCJWVJcecmqss1NdrN4DMDGrvfxH3eOSZDfa43LuaV_vgQGJI7Fl2xv-h2ELRb18qiN9nnKXxd9-_WPrOC8bVT2YYDbG2mU6zHMQr_xi4wJt5DQQJcXibd86KgJg6bIViXwy9tEEgD2vAcngeeOzeb92smmRgqkv9XvAg0B60f0uzLpeHkn5OBP_ExiVw0PcmG2ZLhv6blhDyQnJxNdvgp4BYlRY8qvvd6WrfSSTZnW_mKjzPVupfwvwiInHipdJRdVc&quot;);"></div>
+<!-- Animated Logo -->
+<div class="relative w-[60%] transform -rotate-2 translate-y-8 animate-float">
+<img alt="鴻愿小廚 Logo" class="w-full h-auto transition-all duration-1000 ease-out animate-in translate-y-0 opacity-100" id="footer-logo-scroll" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5eZhN2D1kxk5IEflKgdkA7qkddcA2zyaHdVI-d1yEYTa2a7LT0gv1ZJSqnYtnWPDBsh6x3VK9RBYAjpBQVyUC_4pqrzyrsALuVyIFRcqDtv7zUFVZQWDHk0DofmP9-89OH1urseZRfygLGE_unTE39g5PnrKFMByGjlkzknugUagpHaSquYmrl8EpFmLEI1l1w4dysAg15EWqksrat7Xgobm95sdSXTstap_QQ4m8RWb18v8TNF_t_byR87zMKqs57tYN_ZmeVsxqcQ">
+</div>
+</div>
+</div>
+<!-- Right Column: Info Section (40%) -->
+<div class="lg:col-span-2 flex flex-col gap-12 lg:pl-4">
+<!-- Store Info -->
+<div class="flex flex-col gap-6">
+<h3 class="font-headline-md text-headline-md text-cinematic-green tracking-[0.2em] opacity-0 translate-y-4 transition-all duration-700 animate-in">店家資訊</h3>
+<div class="flex flex-col gap-8">
+<a class="group flex items-start gap-4 opacity-0 translate-y-4 transition-all duration-700 delay-100 animate-in" href="#">
+<svg class="w-6 h-6 text-primary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+<span class="font-body-lg text-body-lg text-cinematic-green/80 group-hover:underline underline-offset-8 decoration-primary/20 leading-relaxed">
+          苗栗縣苑裡鎮客庄里中山路69號
+        </span>
+</a>
+<a class="group flex items-center gap-4 opacity-0 translate-y-4 transition-all duration-700 delay-200 animate-in" href="tel:037-866006">
+<svg class="w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path></svg>
+<span class="font-body-lg text-body-lg text-cinematic-green/80 group-hover:text-primary transition-colors leading-relaxed">
+          037-866006
+        </span>
+</a>
+</div>
+</div>
+<!-- Opening Hours -->
+<div class="flex flex-col gap-6">
+<h3 class="font-headline-md text-headline-md text-cinematic-green tracking-[0.2em] opacity-0 translate-y-4 transition-all duration-700 delay-300 animate-in">營業時間</h3>
+<div class="flex flex-col gap-6 font-body-lg text-body-lg text-cinematic-green/80 tracking-wide">
+<div class="space-y-2 opacity-0 translate-y-4 transition-all duration-700 delay-400 animate-in">
+<p class="font-bold text-cinematic-green">週一、週三至週日</p>
+<div class="flex flex-col gap-1 pl-4 border-l border-outline-variant/30">
+<p class="">Lunch <span class="mx-2 text-outline">—</span> 11:00 – 14:30</p>
+<p class="">Dinner <span class="mx-2 text-outline">—</span> 17:00 – 21:00</p>
+</div>
+</div>
+<div class="mt-4 opacity-0 translate-y-4 transition-all duration-700 delay-500 animate-in">
+<div class="inline-flex bg-[#a6192e] text-white px-6 py-2 rounded-full shadow-md transform -rotate-1 hover:rotate-0 transition-transform cursor-default">
+<span class="font-label-sm uppercase tracking-widest">Closed on Tuesdays / 每週二公休</span>
+</div>
+</div>
+</div>
+</div>
+</div></div></div></footer>
+<script src="js/js.js"></script>
+<div class="fixed bottom-1/4 right-0 z-[100] pointer-events-none opacity-20 w-[180px] md:w-[320px] mix-blend-multiply filter grayscale brightness-110" style="animation: sea-breeze 8s ease-in-out infinite;"><img alt="Floating Crab Decoration" class="w-full h-auto transform -rotate-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBr_tUZMeNDRMqPt4dxq_IgrH_g5kyWl1bfrca3gfpjtfcyVNlVoh3-iFWymz11GmhjiDgswMepmF5AO_VWb-8Ary3gzB__lMoNaZrxu2XwvwJ2ZxEBB0tJFdB1eKUVAgU3O4VxtS13mwuWlBMqjS25DN52wMkMifcmjdsH0s174HlBfXqvgRXTtBX2bWV_gzyKivvZcwmWotzst5FUdeUYkAo74mKNZj2iq6YtOQUenF7dNCyQDAaalvvK1ZkwOmIg6W4KKSrwyLQ"></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body></html>
